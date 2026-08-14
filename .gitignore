@@ -1,0 +1,14 @@
+# Compiled executable
+*.exe
+
+# VS Code settings
+.vscode/
+
+# C/C++ build files
+*.o
+*.obj
+*.out
+
+# Debug files
+*.pdb
+*.ilk
